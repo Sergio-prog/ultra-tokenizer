@@ -1,0 +1,35 @@
+{
+  "name": "ultra-tokenizer",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm vocabs && vite",
+    "build": "pnpm vocabs && tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "smoke": "node --experimental-strip-types scripts/smoke.ts",
+    "validate:bpe": "node --experimental-strip-types scripts/validate-bpe.ts",
+    "vocabs": "node --experimental-strip-types scripts/fetch-vocabs.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@tailwindcss/vite": "^4.3.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "tailwindcss": "^4.3.2"
+  },
+  "devDependencies": {
+    "@anthropic-ai/tokenizer": "^0.0.4",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "ai-tokenizer": "^1.0.6",
+    "js-tiktoken": "^1.0.21",
+    "oxlint": "^1.71.0",
+    "playwright": "^1.61.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  }
+}
